@@ -5,7 +5,8 @@ while True:
     q = input("Ask a question (or type quit to stop): ")
     if q == "quit":
         print("Goodbye")
+        break
     else:
         answer = random.choice(answers)
         print(answer)
-        break
+        
